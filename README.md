@@ -79,6 +79,10 @@ skylineOLED/
 ```
 --- ---
 
+## Asset provenance and redistribution
+
+This is a theme project, not an official Nintendo or Pegasus product. The repository contains third-party graphical resources and a font whose filename refers to Nintendo Switch. This audit did not establish the font's origin or redistribution permission. Do not package or redistribute unverified assets in new releases; inventory each resource, record author, source and license, retain required notices, and replace unverified resources with appropriately licensed alternatives before distributing. Existing files are preserved during review; no license or ownership claim has been changed. Compatibility and asset replacement must be tested on a clean Pegasus installation.
+
 ## 📦 Requirements
 
 - **Pegasus Frontend**  
