@@ -21,6 +21,8 @@
   High contrast • Clean layout • Fast navigation
 </p>
 
+[![Repository quality checks](https://github.com/odevfigueiredo/skylineOLED-pegasus-frontend/actions/workflows/quality.yml/badge.svg?branch=master)](https://github.com/odevfigueiredo/skylineOLED-pegasus-frontend/actions/workflows/quality.yml)
+
 ---
 
 ## 📸 Screenshots
@@ -80,6 +82,12 @@ skylineOLED/
 --- ---
 
 ## Asset provenance and redistribution
+
+| Bundled assets | Inventory and evidence |
+| --- | --- |
+| `assets/fonts/fa-solid-900.ttf` | Internal metadata identifies Font Awesome 5 Free Solid 5.15.4. Its Git blob differs from the [upstream 5.15.4 file](https://github.com/FortAwesome/Font-Awesome/blob/5.15.4/webfonts/fa-solid-900.ttf). The origin of this copy is open. |
+| `assets/fonts/Nintendo_Switch_UI_Font.ttf` | Internal family name `Nintendo Switch UI`, version 2.000. Redistribution permission is unverified. |
+| Images and audio under `assets/` | 181 SVG, 97 JPG, 47 PNG, 52 WAV and one MP3 at this review. These counts identify the inventory. Attribution and permission still require review by source. |
 
 This is a theme project, not an official Nintendo or Pegasus product. The repository contains third-party graphical resources and a font whose filename refers to Nintendo Switch. This audit did not establish the font's origin or redistribution permission. Do not package or redistribute unverified assets in new releases; inventory each resource, record author, source and license, retain required notices, and replace unverified resources with appropriately licensed alternatives before distributing. Existing files are preserved during review; no license or ownership claim has been changed. Compatibility and asset replacement must be tested on a clean Pegasus installation.
 
