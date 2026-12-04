@@ -1,0 +1,29 @@
+name: Repository quality checks
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate theme metadata and referenced preview files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          s = Path('theme.cfg').read_text(encoding='utf-8-sig')
+          for k in ('name:', 'author:', 'version:'): assert any(l.startswith(k) and l[len(k):].strip() for l in s.splitlines())
+          for l in s.splitlines():
+              if l.strip().startswith('assets/'):
+                  assert Path(l.strip()).is_file(), l.strip()
+          assert Path('theme.qml').stat().st_size > 0
+          print('Theme structure checked; QML runtime and asset licensing not certified')
+          PY
